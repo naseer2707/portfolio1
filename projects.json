@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "title": "Calculator App",
+        "description": "A sleek calculator with basic arithmetic operations, built with vanilla JavaScript and naval-themed styling.",
+        "icon": "🧮",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "demoLink": "projects/calculator/index.html",
+        "codeLink": "#",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "title": "Todo List App",
+        "description": "A task management application with local storage persistence, featuring add, complete, and delete functionality.",
+        "icon": "📝",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "demoLink": "projects/todo-app/index.html",
+        "codeLink": "#",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "title": "Weather Dashboard",
+        "description": "A weather application displaying current conditions and forecasts with beautiful naval-themed UI.",
+        "icon": "🌤️",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "demoLink": "projects/weather-app/index.html",
+        "codeLink": "#",
+        "featured": true
+    },
+    {
+        "id": 4,
+        "title": "Snake Game",
+        "description": "Classic snake game reimagined with ocean theme. Navigate the seas and collect treasures!",
+        "icon": "🐍",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Canvas"
+        ],
+        "demoLink": "projects/snake-game/index.html",
+        "codeLink": "#",
+        "featured": true
+    }
+]
